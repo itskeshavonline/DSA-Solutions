@@ -137,3 +137,4 @@
 | 135 | [Subtree Sum](./Manual/Medium/Subtree%20Sum) | [Manual](https://www.codechef.com/learn/course/trees-new/TREESP02/problems/SUBTREESUM) | Medium | 14 Nov 2026 | 02:11 pm |
 | 136 | [Diameter of the tree](./Manual/Medium/Diameter%20of%20the%20tree) | [Manual](https://www.codechef.com/learn/course/trees-new/TREESP02/problems/TREEDIAMETER) | Medium | 14 Nov 2026 | 06:57 pm |
 | 137 | [Count Complete Tree Nodes](./LeetCode/Medium/Count%20Complete%20Tree%20Nodes) | [LeetCode](https://leetcode.com/problems/count-complete-tree-nodes/) | Medium | 03 Dec 2026 | 10:18 am |
+| 138 | [Minimum time to collect all coins](./Manual/Medium/Minimum%20time%20to%20collect%20all%20coins) | [Manual](https://www.codechef.com/learn/course/trees-new/TREESP02/problems/TREECOINS?tab=statement) | Medium | 03 Dec 2026 | 03:48 pm |
