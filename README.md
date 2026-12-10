@@ -142,3 +142,4 @@
 | 140 | [Average of Levels in Binary Tree](./LeetCode/Easy/Average%20of%20Levels%20in%20Binary%20Tree) | [LeetCode](https://leetcode.com/problems/average-of-levels-in-binary-tree/) | Easy | 10 Dec 2026 | 08:56 am |
 | 141 | [Binary Tree Level Order Traversal](./LeetCode/Medium/Binary%20Tree%20Level%20Order%20Traversal) | [LeetCode](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Medium | 10 Dec 2026 | 09:13 am |
 | 142 | [Binary Tree Level Order Traversal 2](./LeetCode/Medium/Binary%20Tree%20Level%20Order%20Traversal%202) | LeetCode | Medium | 10 Dec 2026 | 10:48 am |
+| 143 | [Binary Tree Zigzag Level Order Traversal](./LeetCode/Medium/Binary%20Tree%20Zigzag%20Level%20Order%20Traversal) | [LeetCode](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/) | Medium | 10 Dec 2026 | 11:01 am |
