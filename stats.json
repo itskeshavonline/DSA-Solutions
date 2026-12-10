@@ -1,12 +1,12 @@
 {
-  "totalSolved": 142,
+  "totalSolved": 143,
   "currentStreak": 1,
   "maxStreak": 7,
   "lastSyncDate": "2026-12-10",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 61,
-    "medium": 63,
+    "medium": 64,
     "hard": 9,
     "basic": 9
   },
@@ -152,7 +152,8 @@
     "Manual_Minimum_time_to_collect_all_coins": true,
     "LeetCode_Invert_Binary_Tree": true,
     "LeetCode_Average_of_Levels_in_Binary_Tree": true,
-    "LeetCode_Binary_Tree_Level_Order_Traversal": true
+    "LeetCode_Binary_Tree_Level_Order_Traversal": true,
+    "LeetCode_Binary_Tree_Level_Order_Traversal_2": true
   },
   "activityHistory": {
     "2026-07-14": 3,
@@ -209,10 +210,11 @@
     "2026-11-14": 3,
     "2026-12-03": 2,
     "2026-12-06": 1,
-    "2026-12-10": 2
+    "2026-12-10": 3
   },
   "todayProblems": [
     "Average of Levels in Binary Tree",
-    "Binary Tree Level Order Traversal"
+    "Binary Tree Level Order Traversal",
+    "Binary Tree Level Order Traversal 2"
   ]
 }
