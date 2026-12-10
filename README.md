@@ -144,3 +144,4 @@
 | 142 | [Binary Tree Level Order Traversal 2](./LeetCode/Medium/Binary%20Tree%20Level%20Order%20Traversal%202) | LeetCode | Medium | 10 Dec 2026 | 10:48 am |
 | 143 | [Binary Tree Zigzag Level Order Traversal](./LeetCode/Medium/Binary%20Tree%20Zigzag%20Level%20Order%20Traversal) | [LeetCode](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/) | Medium | 10 Dec 2026 | 11:01 am |
 | 144 | [Binary Tree Right Side View](./LeetCode/Medium/Binary%20Tree%20Right%20Side%20View) | [LeetCode](https://leetcode.com/problems/binary-tree-right-side-view/) | Medium | 10 Dec 2026 | 11:25 am |
+| 145 | [Left View of Binary Tree](./GeeksForGeeks/Easy/Left%20View%20of%20Binary%20Tree) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/left-view-of-binary-tree/1) | Easy | 10 Dec 2026 | 11:34 am |

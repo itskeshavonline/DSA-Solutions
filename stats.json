@@ -1,11 +1,11 @@
 {
-  "totalSolved": 145,
+  "totalSolved": 146,
   "currentStreak": 1,
   "maxStreak": 7,
   "lastSyncDate": "2026-12-10",
-  "todayCount": 5,
+  "todayCount": 6,
   "difficultyCounts": {
-    "easy": 61,
+    "easy": 62,
     "medium": 66,
     "hard": 9,
     "basic": 9
@@ -155,7 +155,8 @@
     "LeetCode_Binary_Tree_Level_Order_Traversal": true,
     "LeetCode_Binary_Tree_Level_Order_Traversal_2": true,
     "LeetCode_Binary_Tree_Zigzag_Level_Order_Traversal": true,
-    "LeetCode_Binary_Tree_Right_Side_View": true
+    "LeetCode_Binary_Tree_Right_Side_View": true,
+    "GeeksForGeeks_Left_View_of_Binary_Tree": true
   },
   "activityHistory": {
     "2026-07-14": 3,
@@ -212,13 +213,14 @@
     "2026-11-14": 3,
     "2026-12-03": 2,
     "2026-12-06": 1,
-    "2026-12-10": 5
+    "2026-12-10": 6
   },
   "todayProblems": [
     "Average of Levels in Binary Tree",
     "Binary Tree Level Order Traversal",
     "Binary Tree Level Order Traversal 2",
     "Binary Tree Zigzag Level Order Traversal",
-    "Binary Tree Right Side View"
+    "Binary Tree Right Side View",
+    "Left View of Binary Tree"
   ]
 }
