@@ -139,3 +139,4 @@
 | 137 | [Count Complete Tree Nodes](./LeetCode/Medium/Count%20Complete%20Tree%20Nodes) | [LeetCode](https://leetcode.com/problems/count-complete-tree-nodes/) | Medium | 03 Dec 2026 | 10:18 am |
 | 138 | [Minimum time to collect all coins](./Manual/Medium/Minimum%20time%20to%20collect%20all%20coins) | [Manual](https://www.codechef.com/learn/course/trees-new/TREESP02/problems/TREECOINS?tab=statement) | Medium | 03 Dec 2026 | 03:48 pm |
 | 139 | [Invert Binary Tree](./LeetCode/Easy/Invert%20Binary%20Tree) | [LeetCode](https://leetcode.com/problems/invert-binary-tree/) | Easy | 06 Dec 2026 | 02:59 pm |
+| 140 | [Average of Levels in Binary Tree](./LeetCode/Easy/Average%20of%20Levels%20in%20Binary%20Tree) | [LeetCode](https://leetcode.com/problems/average-of-levels-in-binary-tree/) | Easy | 10 Dec 2026 | 08:56 am |
