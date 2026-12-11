@@ -146,3 +146,4 @@
 | 144 | [Binary Tree Right Side View](./LeetCode/Medium/Binary%20Tree%20Right%20Side%20View) | [LeetCode](https://leetcode.com/problems/binary-tree-right-side-view/) | Medium | 10 Dec 2026 | 11:25 am |
 | 145 | [Left View of Binary Tree](./GeeksForGeeks/Easy/Left%20View%20of%20Binary%20Tree) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/left-view-of-binary-tree/1) | Easy | 10 Dec 2026 | 11:34 am |
 | 146 | [Maximum Width of Binary Tree](./Manual/Medium/Maximum%20Width%20of%20Binary%20Tree) | [Manual](https://leetcode.com/problems/maximum-width-of-binary-tree/description/) | Medium | 10 Dec 2026 | 10:09 pm |
+| 147 | [Find Largest Value in Each Tree Row](./LeetCode/Medium/Find%20Largest%20Value%20in%20Each%20Tree%20Row) | [LeetCode](https://leetcode.com/problems/find-largest-value-in-each-tree-row/) | Medium | 11 Dec 2026 | 08:58 am |
