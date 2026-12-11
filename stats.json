@@ -1,12 +1,12 @@
 {
-  "totalSolved": 149,
+  "totalSolved": 150,
   "currentStreak": 2,
   "maxStreak": 7,
   "lastSyncDate": "2026-12-11",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 62,
-    "medium": 69,
+    "medium": 70,
     "hard": 9,
     "basic": 9
   },
@@ -159,7 +159,8 @@
     "GeeksForGeeks_Left_View_of_Binary_Tree": true,
     "Manual_Maximum_Width_of_Binary_Tree": true,
     "LeetCode_Find_Largest_Value_in_Each_Tree_Row": true,
-    "LeetCode_Maximum_Width_of_Binary_Tree": true
+    "LeetCode_Maximum_Width_of_Binary_Tree": true,
+    "LeetCode_Check_Completeness_of_a_Binary_Tree": true
   },
   "activityHistory": {
     "2026-07-14": 3,
@@ -217,10 +218,11 @@
     "2026-12-03": 2,
     "2026-12-06": 1,
     "2026-12-10": 7,
-    "2026-12-11": 2
+    "2026-12-11": 3
   },
   "todayProblems": [
     "Find Largest Value in Each Tree Row",
-    "Maximum Width of Binary Tree"
+    "Maximum Width of Binary Tree",
+    "Check Completeness of a Binary Tree"
   ]
 }
