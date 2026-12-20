@@ -151,3 +151,4 @@
 | 149 | [Range Sum Query - Mutable](./LeetCode/Medium/Range%20Sum%20Query%20-%20Mutable) | [LeetCode](https://leetcode.com/problems/range-sum-query-mutable/) | Medium | 14 Dec 2026 | 02:47 pm |
 | 150 | [Queue Reconstruction by Height](./LeetCode/Medium/Queue%20Reconstruction%20by%20Height) | [LeetCode](https://leetcode.com/problems/queue-reconstruction-by-height/) | Medium | 17 Dec 2026 | 08:37 am |
 | 151 | [Reverse Pairs](./LeetCode/Hard/Reverse%20Pairs) | [LeetCode](https://leetcode.com/problems/reverse-pairs/) | Hard | 20 Dec 2026 | 10:20 am |
+| 152 | [Count Inversions](./GeeksForGeeks/Medium/Count%20Inversions) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/inversion-of-array-1587115620/1) | Medium | 20 Dec 2026 | 02:47 pm |
