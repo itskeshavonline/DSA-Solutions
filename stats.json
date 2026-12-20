@@ -1,13 +1,13 @@
 {
-  "totalSolved": 152,
+  "totalSolved": 153,
   "currentStreak": 1,
   "maxStreak": 7,
-  "lastSyncDate": "2026-12-17",
+  "lastSyncDate": "2026-12-20",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 62,
     "medium": 72,
-    "hard": 9,
+    "hard": 10,
     "basic": 9
   },
   "syncedProblems": {
@@ -162,7 +162,8 @@
     "LeetCode_Maximum_Width_of_Binary_Tree": true,
     "LeetCode_Check_Completeness_of_a_Binary_Tree": true,
     "LeetCode_Range_Sum_Query_-_Mutable": true,
-    "LeetCode_Queue_Reconstruction_by_Height": true
+    "LeetCode_Queue_Reconstruction_by_Height": true,
+    "LeetCode_Reverse_Pairs": true
   },
   "activityHistory": {
     "2026-07-14": 3,
@@ -222,9 +223,10 @@
     "2026-12-10": 7,
     "2026-12-11": 3,
     "2026-12-14": 1,
-    "2026-12-17": 1
+    "2026-12-17": 1,
+    "2026-12-20": 1
   },
   "todayProblems": [
-    "Queue Reconstruction by Height"
+    "Reverse Pairs"
   ]
 }
