@@ -153,3 +153,4 @@
 | 151 | [Reverse Pairs](./LeetCode/Hard/Reverse%20Pairs) | [LeetCode](https://leetcode.com/problems/reverse-pairs/) | Hard | 20 Dec 2026 | 10:20 am |
 | 152 | [Count Inversions](./GeeksForGeeks/Medium/Count%20Inversions) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/inversion-of-array-1587115620/1) | Medium | 20 Dec 2026 | 02:47 pm |
 | 153 | [Infix to Postfix conversion](./Manual/Medium/Infix%20to%20Postfix%20conversion) | [Manual](https://www.codechef.com/learn/course/stacks-and-queues-new/STACKQUE02/problems/STACK07) | Medium | 26 Dec 2026 | 10:46 pm |
+| 154 | [Count of Range Sum](./LeetCode/Hard/Count%20of%20Range%20Sum) | [LeetCode](https://leetcode.com/problems/count-of-range-sum/) | Hard | 27 Dec 2026 | 06:22 am |
