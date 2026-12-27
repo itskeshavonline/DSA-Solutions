@@ -155,3 +155,4 @@
 | 153 | [Infix to Postfix conversion](./Manual/Medium/Infix%20to%20Postfix%20conversion) | [Manual](https://www.codechef.com/learn/course/stacks-and-queues-new/STACKQUE02/problems/STACK07) | Medium | 26 Dec 2026 | 10:46 pm |
 | 154 | [Count of Range Sum](./LeetCode/Hard/Count%20of%20Range%20Sum) | [LeetCode](https://leetcode.com/problems/count-of-range-sum/) | Hard | 27 Dec 2026 | 06:22 am |
 | 155 | [Maximum Reachable Level](./LeetCode/Easy/Maximum%20Reachable%20Level) | [LeetCode](https://leetcode.com/problems/maximum-reachable-level/) | Easy | 27 Dec 2026 | 10:14 am |
+| 156 | [Permutation Difference Between Two Strings II](./LeetCode/Medium/Permutation%20Difference%20Between%20Two%20Strings%20II) | [LeetCode](https://leetcode.com/problems/permutation-difference-between-two-strings-ii/) | Medium | 27 Dec 2026 | 10:16 am |
