@@ -1,11 +1,11 @@
 {
-  "totalSolved": 158,
-  "currentStreak": 2,
+  "totalSolved": 159,
+  "currentStreak": 1,
   "maxStreak": 7,
-  "lastSyncDate": "2026-12-27",
-  "todayCount": 3,
+  "lastSyncDate": "2026-12-29",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 63,
+    "easy": 64,
     "medium": 75,
     "hard": 11,
     "basic": 9
@@ -168,7 +168,8 @@
     "Manual_Infix_to_Postfix_conversion": true,
     "LeetCode_Count_of_Range_Sum": true,
     "LeetCode_Maximum_Reachable_Level": true,
-    "LeetCode_Permutation_Difference_Between_Two_Strings_II": true
+    "LeetCode_Permutation_Difference_Between_Two_Strings_II": true,
+    "LeetCode_Word_Pattern": true
   },
   "activityHistory": {
     "2026-07-14": 3,
@@ -231,11 +232,10 @@
     "2026-12-17": 1,
     "2026-12-20": 2,
     "2026-12-26": 1,
-    "2026-12-27": 3
+    "2026-12-27": 3,
+    "2026-12-29": 1
   },
   "todayProblems": [
-    "Count of Range Sum",
-    "Maximum Reachable Level",
-    "Permutation Difference Between Two Strings II"
+    "Word Pattern"
   ]
 }
