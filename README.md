@@ -158,3 +158,4 @@
 | 156 | [Permutation Difference Between Two Strings II](./LeetCode/Medium/Permutation%20Difference%20Between%20Two%20Strings%20II) | [LeetCode](https://leetcode.com/problems/permutation-difference-between-two-strings-ii/) | Medium | 27 Dec 2026 | 10:16 am |
 | 157 | [Word Pattern](./LeetCode/Easy/Word%20Pattern) | [LeetCode](https://leetcode.com/problems/word-pattern/) | Easy | 29 Dec 2026 | 03:50 am |
 | 158 | [Valid Parentheses](./LeetCode/Easy/Valid%20Parentheses) | [LeetCode](https://leetcode.com/problems/valid-parentheses/) | Easy | 29 Dec 2026 | 04:08 am |
+| 159 | [Score of Parentheses](./LeetCode/Medium/Score%20of%20Parentheses) | [LeetCode](https://leetcode.com/problems/score-of-parentheses/) | Medium | 29 Dec 2026 | 05:41 am |
