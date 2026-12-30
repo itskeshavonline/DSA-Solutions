@@ -1,11 +1,11 @@
 {
-  "totalSolved": 161,
-  "currentStreak": 1,
+  "totalSolved": 162,
+  "currentStreak": 2,
   "maxStreak": 7,
-  "lastSyncDate": "2026-12-29",
-  "todayCount": 3,
+  "lastSyncDate": "2026-12-30",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 65,
+    "easy": 66,
     "medium": 76,
     "hard": 11,
     "basic": 9
@@ -171,7 +171,8 @@
     "LeetCode_Permutation_Difference_Between_Two_Strings_II": true,
     "LeetCode_Word_Pattern": true,
     "LeetCode_Valid_Parentheses": true,
-    "LeetCode_Score_of_Parentheses": true
+    "LeetCode_Score_of_Parentheses": true,
+    "LeetCode_First_Unique_Character_in_a_String": true
   },
   "activityHistory": {
     "2026-07-14": 3,
@@ -235,11 +236,10 @@
     "2026-12-20": 2,
     "2026-12-26": 1,
     "2026-12-27": 3,
-    "2026-12-29": 3
+    "2026-12-29": 3,
+    "2026-12-30": 1
   },
   "todayProblems": [
-    "Word Pattern",
-    "Valid Parentheses",
-    "Score of Parentheses"
+    "First Unique Character in a String"
   ]
 }

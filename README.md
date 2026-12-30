@@ -159,3 +159,4 @@
 | 157 | [Word Pattern](./LeetCode/Easy/Word%20Pattern) | [LeetCode](https://leetcode.com/problems/word-pattern/) | Easy | 29 Dec 2026 | 03:50 am |
 | 158 | [Valid Parentheses](./LeetCode/Easy/Valid%20Parentheses) | [LeetCode](https://leetcode.com/problems/valid-parentheses/) | Easy | 29 Dec 2026 | 04:08 am |
 | 159 | [Score of Parentheses](./LeetCode/Medium/Score%20of%20Parentheses) | [LeetCode](https://leetcode.com/problems/score-of-parentheses/) | Medium | 29 Dec 2026 | 05:41 am |
+| 160 | [First Unique Character in a String](./LeetCode/Easy/First%20Unique%20Character%20in%20a%20String) | [LeetCode](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | 30 Dec 2026 | 11:40 pm |
